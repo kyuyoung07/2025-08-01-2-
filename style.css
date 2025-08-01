@@ -1,0 +1,19 @@
+.main{
+    display: flex;
+    flex-direction: column;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    color: white;
+    background-color: black;
+}
+
+.second{
+    align-self: center;
+}
+
+.third{
+    align-self: flex-end;
+}
